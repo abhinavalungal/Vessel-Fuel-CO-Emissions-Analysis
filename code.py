@@ -13,7 +13,7 @@ from statsmodels.stats.multicomp import pairwise_tukeyhsd
 # -----------------------------
 # 2. Load Dataset
 # -----------------------------
-df = pd.read_csv("ship_fuel_efficiency.csv")
+df = pd.read_csv("vessel_fuel_efficiency.csv")
 
 # Preview data
 df.head()
